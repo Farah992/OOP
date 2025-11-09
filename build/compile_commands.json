@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/farah/t1/build",
+  "command": "C:\\msys64\\mingw64\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\t1.dir\\t1.cpp.obj -c C:\\Users\\farah\\t1\\t1.cpp",
+  "file": "C:/Users/farah/t1/t1.cpp",
+  "output": "CMakeFiles/t1.dir/t1.cpp.obj"
+}
+]
